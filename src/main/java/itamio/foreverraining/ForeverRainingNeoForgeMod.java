@@ -5,10 +5,6 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.tick.ServerTickEvent;
 
-/**
- * Forever Raining — makes it rain all the time.
- * Unofficial NeoForge port for Minecraft 26.3.
- */
 @Mod(ForeverRainingNeoForgeMod.MOD_ID)
 public class ForeverRainingNeoForgeMod {
     public static final String MOD_ID = "foreverraining263";
@@ -19,10 +15,8 @@ public class ForeverRainingNeoForgeMod {
 
     private void onServerTick(ServerTickEvent.Post event) {
         var server = event.getServer();
-        for (var level : server.getAllLevels()) {
-            if (!level.isRaining()) {
-                level.setWeatherParameters(0, 6000, true, false);
-            }
+        if (!server.overworld().isRaining()) {
+            server.setWeatherParameters(0, 6000, true, false);
         }
     }
 }
