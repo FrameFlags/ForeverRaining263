@@ -9,7 +9,7 @@ public class ForeverRainingMod implements ModInitializer {
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             var level = server.overworld();
             if (!level.isRaining()) {
-                level.setWeatherParameters(0, 6000, true, false);
+                server.setWeatherParameters(0, 6000, true, false);
             }
         });
     }
