@@ -38,7 +38,7 @@ jobs:
       - name: Stage mod for test client
         run: |
           mkdir -p run/mods
-          cp build/libs/bettersafebed-1.20.1-forge-*.jar run/mods/
+          cp build/libs/foreverraining263-1.20.1-forge-*.jar run/mods/
           ls -la run/mods/
 
       - name: Run Minecraft 1.20.1 client (title screen + in-game world load)
