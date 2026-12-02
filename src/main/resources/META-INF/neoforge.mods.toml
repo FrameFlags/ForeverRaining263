@@ -3,21 +3,21 @@ loaderVersion="[1,)"
 license="GPL-3.0-only"
 
 [[mods]]
-modId="ante"
+modId="foreverraining263"
 version="1.0.0"
-displayName="Anvil Never Too Expensive"
+displayName="Forever Raining"
 credits="tinytransfem"
 authors="Itamio, tinytransfem"
-description='''Removes the anvil Too Expensive level cap. Unofficial NeoForge port of Anvil Never Too Expensive by tinytransfem (GPL-3.0-only). See NOTICE for credit and licensing.'''
+description='''Makes it rain all the time in a Minecraft world.'''
 
-[[dependencies.ante]]
+[[dependencies.foreverraining263]]
     modId="neoforge"
     mandatory=true
     versionRange="[21.11,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.ante]]
+[[dependencies.foreverraining263]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.21.11]"
