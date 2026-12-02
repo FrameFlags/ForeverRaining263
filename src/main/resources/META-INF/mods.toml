@@ -3,20 +3,20 @@ loaderVersion="[47,)"
 license="MIT"
 
 [[mods]]
-modId="bettersafebed"
+modId="foreverraining263"
 version="1.0.0"
 displayName="Forever Raining"
 authors="Itamio, frankV"
-description='''Lets you sleep when safe even if monsters lurk nearby out of reach. Unofficial Forge port of Forever Raining by frankV (MIT) for Minecraft 1.20.1. See NOTICE for credit.'''
+description='''Makes it rain all the time in a Minecraft world.'''
 
-[[dependencies.bettersafebed]]
+[[dependencies.foreverraining263]]
     modId="forge"
     mandatory=true
     versionRange="[47,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.bettersafebed]]
+[[dependencies.foreverraining263]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.20.1,1.21)"
