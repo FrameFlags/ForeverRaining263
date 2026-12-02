@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "foreverraining263",
+  "version": "${version}",
+  "name": "Forever Raining",
+  "description": "Makes it rain all the time in a Minecraft world.",
+  "authors": [
+    "Itamio"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "itamio.foreverraining.ForeverRainingMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
